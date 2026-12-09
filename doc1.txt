@@ -1,0 +1,7 @@
+Early UNIX didn't have word processors like we thikn of themm today.
+Instead,
+you wrote a plain text document that might have embedded special commands to 
+underline text or create a list of bulet points. But how did you chek
+the
+spelling of you document?
+This line is to test lines longer than 100 characters which is the maximum  of str. Will it overflow or just drop it?

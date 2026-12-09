@@ -1,0 +1,1 @@
+test program. this should be uppercase after a pipe into toupper
